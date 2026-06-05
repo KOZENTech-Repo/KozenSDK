@@ -18,9 +18,9 @@ afterEvaluate {
             release(MavenPublication) {
                 groupId = 'com.github.KOZENTech-Repo'
                 artifactId = 'FinancialLib'
-                version = '1.5.0'
+                version = '1.5.2'
 
-                artifact("$projectDir/libs/FinancialLib_1.5.0_release.aar")
+                artifact("$projectDir/libs/FinancialLib_1.5.2_release.aar")
             }
         }
     }
