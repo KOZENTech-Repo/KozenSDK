@@ -14,13 +14,13 @@ KozenSDK 是面向 Java / Android 开发者的 Android SDK 集合，提供 Kozen
 
 - 模块目录：`Component/`
 - Maven artifactId：`ComponentLib`
-- 当前发布版本：`1.3.2`
-- 当前 AAR：`Component/libs/ComponentLib_1.3.2_release.aar`
+- 当前发布版本：`1.5.0`
+- 当前 AAR：`Component/libs/ComponentLib_1.5.0_release.aar`
 
 依赖方式：
 
 ```gradle
-implementation 'com.github.KOZENTech-Repo.KozenSDK:ComponentLib:1.3.2'
+implementation 'com.github.KOZENTech-Repo.KozenSDK:ComponentLib:1.5.0'
 ```
 
 ### FinancialLib
@@ -65,7 +65,7 @@ implementation 'com.github.KOZENTech-Repo.KozenSDK:TerminalManagerLib:1.3.0'
 
 ```gradle
 dependencies {
-    implementation 'com.github.KOZENTech-Repo.KozenSDK:ComponentLib:1.3.2'
+    implementation 'com.github.KOZENTech-Repo.KozenSDK:ComponentLib:1.5.0'
     implementation 'com.github.KOZENTech-Repo.KozenSDK:FinancialLib:1.5.2'
     implementation 'com.github.KOZENTech-Repo.KozenSDK:TerminalManagerLib:1.3.0'
 }
@@ -83,7 +83,7 @@ implementation 'com.github.KOZENTech-Repo.KozenSDK:FinancialLib:1.5.2'
 
 | 模块 | 当前版本 | 说明 |
 | --- | --- | --- |
-| ComponentLib | 1.3.2 | 当前 Component 发布版本 |
+| ComponentLib | 1.5.0 | 当前 Component 发布版本 |
 | FinancialLib | 1.5.2 | 当前 Financial 发布版本 |
 | TerminalManagerLib | 1.3.0 | 当前 TerminalManager 发布版本 |
 
@@ -100,6 +100,8 @@ implementation 'com.github.KOZENTech-Repo.KozenSDK:FinancialLib:1.5.2'
 - 1.3.0
 - 1.3.1
 - 1.3.2
+- 1.4.0
+- 1.5.0
 
 #### FinancialLib
 
