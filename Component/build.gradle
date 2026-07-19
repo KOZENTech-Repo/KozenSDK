@@ -18,9 +18,9 @@ afterEvaluate {
             release(MavenPublication) {
                 groupId = 'com.github.KOZENTech-Repo'
                 artifactId = 'ComponentLib'
-                version = '1.5.0'
+                version = '1.5.1'
 
-                artifact("$projectDir/libs/ComponentLib_1.5.0_release.aar")
+                artifact("$projectDir/libs/ComponentLib_1.5.1_release.aar")
             }
         }
     }
