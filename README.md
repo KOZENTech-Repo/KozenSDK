@@ -14,39 +14,39 @@ KozenSDK 是面向 Java / Android 开发者的 Android SDK 集合，提供 Kozen
 
 - 模块目录：`Component/`
 - Maven artifactId：`ComponentLib`
-- 当前发布版本：`1.5.1`
-- 当前 AAR：`Component/libs/ComponentLib_1.5.1_release.aar`
+- 当前发布版本：`1.6.0`
+- 当前 AAR：`Component/libs/ComponentLib_1.6.0_release.aar`
 
 依赖方式：
 
 ```gradle
-implementation 'com.github.KOZENTech-Repo.KozenSDK:ComponentLib:1.5.1'
+implementation 'com.github.KOZENTech-Repo.KozenSDK:ComponentLib:1.6.0'
 ```
 
 ### FinancialLib
 
 - 模块目录：`Financial/`
 - Maven artifactId：`FinancialLib`
-- 当前发布版本：`1.5.2`
-- 当前 AAR：`Financial/libs/FinancialLib_1.5.2_release.aar`
+- 当前发布版本：`1.6.1`
+- 当前 AAR：`Financial/libs/FinancialLib_1.6.1_release.aar`
 
 依赖方式：
 
 ```gradle
-implementation 'com.github.KOZENTech-Repo.KozenSDK:FinancialLib:1.5.2'
+implementation 'com.github.KOZENTech-Repo.KozenSDK:FinancialLib:1.6.1'
 ```
 
 ### TerminalManagerLib
 
 - 模块目录：`TerminalManager/`
 - Maven artifactId：`TerminalManagerLib`
-- 当前发布版本：`1.3.0`
-- 当前 AAR：`TerminalManager/libs/TerminalManagerLib_1.3.0_release.aar`
+- 当前发布版本：`1.4.0`
+- 当前 AAR：`TerminalManager/libs/TerminalManagerLib_1.4.0_release.aar`
 
 依赖方式：
 
 ```gradle
-implementation 'com.github.KOZENTech-Repo.KozenSDK:TerminalManagerLib:1.3.0'
+implementation 'com.github.KOZENTech-Repo.KozenSDK:TerminalManagerLib:1.4.0'
 ```
 
 ## Android 版本要求
@@ -65,16 +65,16 @@ implementation 'com.github.KOZENTech-Repo.KozenSDK:TerminalManagerLib:1.3.0'
 
 ```gradle
 dependencies {
-    implementation 'com.github.KOZENTech-Repo.KozenSDK:ComponentLib:1.5.1'
-    implementation 'com.github.KOZENTech-Repo.KozenSDK:FinancialLib:1.5.2'
-    implementation 'com.github.KOZENTech-Repo.KozenSDK:TerminalManagerLib:1.3.0'
+    implementation 'com.github.KOZENTech-Repo.KozenSDK:ComponentLib:1.6.0'
+    implementation 'com.github.KOZENTech-Repo.KozenSDK:FinancialLib:1.6.1'
+    implementation 'com.github.KOZENTech-Repo.KozenSDK:TerminalManagerLib:1.4.0'
 }
 ```
 
 如果只需要部分能力，可以只引入对应模块。例如只使用金融能力时，仅引入：
 
 ```gradle
-implementation 'com.github.KOZENTech-Repo.KozenSDK:FinancialLib:1.5.2'
+implementation 'com.github.KOZENTech-Repo.KozenSDK:FinancialLib:1.6.1'
 ```
 
 ## 版本说明
@@ -83,9 +83,9 @@ implementation 'com.github.KOZENTech-Repo.KozenSDK:FinancialLib:1.5.2'
 
 | 模块 | 当前版本 | 说明 |
 | --- | --- | --- |
-| ComponentLib | 1.5.1 | 当前 Component 发布版本 |
-| FinancialLib | 1.5.2 | 当前 Financial 发布版本 |
-| TerminalManagerLib | 1.3.0 | 当前 TerminalManager 发布版本 |
+| ComponentLib | 1.6.0 | 当前 Component 发布版本 |
+| FinancialLib | 1.6.1 | 当前 Financial 发布版本 |
+| TerminalManagerLib | 1.4.0 | 当前 TerminalManager 发布版本 |
 
 ### 历史版本
 
@@ -103,6 +103,7 @@ implementation 'com.github.KOZENTech-Repo.KozenSDK:FinancialLib:1.5.2'
 - 1.4.0
 - 1.5.0
 - 1.5.1
+- 1.6.0
 
 #### FinancialLib
 
@@ -126,6 +127,8 @@ implementation 'com.github.KOZENTech-Repo.KozenSDK:FinancialLib:1.5.2'
 - 1.5.0
 - 1.5.1
 - 1.5.2
+- 1.6.0
+- 1.6.1
 
 #### TerminalManagerLib
 
@@ -137,3 +140,6 @@ implementation 'com.github.KOZENTech-Repo.KozenSDK:FinancialLib:1.5.2'
 - 1.1.2
 - 1.2.0
 - 1.3.0
+- 1.3.2
+- 1.3.3
+- 1.4.0
