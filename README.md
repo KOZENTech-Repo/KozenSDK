@@ -1,53 +1,18 @@
 # KozenSDK
 
-KozenSDK 是面向 Java / Android 开发者的 Android SDK 集合，提供 Kozen 终端相关能力的封装，方便业务应用快速集成硬件、金融和终端管理能力。
-
-本仓库当前包含 3 个 Android Library 模块：
-
-- `Component`：基础组件与硬件组件能力封装。
-- `Financial`：金融支付、交易及相关终端金融能力封装。
-- `TerminalManager`：终端管理、设备管理及相关系统能力封装。
+KozenSDK 为 Android 应用提供 Kozen 终端的硬件、金融交易和设备管理接口。可按需下载各模块的 AAR 文件。
 
 ## 模块说明
 
-### ComponentLib
+### 当前版本
 
-- 模块目录：`Component/`
-- Maven artifactId：`ComponentLib`
-- 当前发布版本：`1.6.0`
-- 当前 AAR：`Component/libs/ComponentLib_1.6.0_release.aar`
+| 模块 | 功能 | 最新 AAR 版本 | 文件 |
+| --- | --- | --- | --- |
+| [ComponentLib](Component/libs/) | 基础组件与硬件接口 | 1.6.2 | [ComponentLib_1.6.2_release.aar](Component/libs/ComponentLib_1.6.2_release.aar) |
+| [FinancialLib](Financial/libs/) | 支付与金融交易 | 1.8.0 | [FinancialLib_1.8.0_release.aar](Financial/libs/FinancialLib_1.8.0_release.aar) |
+| [TerminalManagerLib](TerminalManager/libs/) | 终端、设备与系统管理 | 1.7.0 | [TerminalManagerLib_1.7.0_release.aar](TerminalManager/libs/TerminalManagerLib_1.7.0_release.aar) |
 
-依赖方式：
-
-```gradle
-implementation 'com.github.KOZENTech-Repo.KozenSDK:ComponentLib:1.6.0'
-```
-
-### FinancialLib
-
-- 模块目录：`Financial/`
-- Maven artifactId：`FinancialLib`
-- 当前发布版本：`1.6.1`
-- 当前 AAR：`Financial/libs/FinancialLib_1.6.1_release.aar`
-
-依赖方式：
-
-```gradle
-implementation 'com.github.KOZENTech-Repo.KozenSDK:FinancialLib:1.6.1'
-```
-
-### TerminalManagerLib
-
-- 模块目录：`TerminalManager/`
-- Maven artifactId：`TerminalManagerLib`
-- 当前发布版本：`1.4.0`
-- 当前 AAR：`TerminalManager/libs/TerminalManagerLib_1.4.0_release.aar`
-
-依赖方式：
-
-```gradle
-implementation 'com.github.KOZENTech-Repo.KozenSDK:TerminalManagerLib:1.4.0'
-```
+点击模块名可查看该模块的全部 AAR。表中的版本号对应仓库内的文件，Maven 依赖请使用已发布的版本号。
 
 ## Android 版本要求
 
@@ -61,31 +26,33 @@ implementation 'com.github.KOZENTech-Repo.KozenSDK:TerminalManagerLib:1.4.0'
 
 ## 使用示例
 
-在 Android 应用模块的 `build.gradle` 中按需引入对应库：
+### 本地 AAR
+
+从上表下载所需的 AAR，放入应用模块的 `libs/` 目录（例如 `app/libs/`），然后在该模块的 `build.gradle` 中添加对应的依赖。以下示例引入全部三个模块。
 
 ```gradle
 dependencies {
-    implementation 'com.github.KOZENTech-Repo.KozenSDK:ComponentLib:1.6.0'
-    implementation 'com.github.KOZENTech-Repo.KozenSDK:FinancialLib:1.6.1'
-    implementation 'com.github.KOZENTech-Repo.KozenSDK:TerminalManagerLib:1.4.0'
+    implementation files('libs/ComponentLib_1.6.2_release.aar')
+    implementation files('libs/FinancialLib_1.8.0_release.aar')
+    implementation files('libs/TerminalManagerLib_1.7.0_release.aar')
 }
 ```
 
-如果只需要部分能力，可以只引入对应模块。例如只使用金融能力时，仅引入：
+升级时请同步替换 AAR 文件和依赖中的文件名，避免同时引入同一模块的多个版本。
+
+### Maven 依赖
+
+已配置 JitPack 的项目可按以下格式引用已发布的模块。将每行的 `<version>` 替换为该模块在 JitPack 上可用的版本号。同一模块只需选择一种接入方式。
 
 ```gradle
-implementation 'com.github.KOZENTech-Repo.KozenSDK:FinancialLib:1.6.1'
+dependencies {
+    implementation 'com.github.KOZENTech-Repo.KozenSDK:ComponentLib:<version>'
+    implementation 'com.github.KOZENTech-Repo.KozenSDK:FinancialLib:<version>'
+    implementation 'com.github.KOZENTech-Repo.KozenSDK:TerminalManagerLib:<version>'
+}
 ```
 
 ## 版本说明
-
-### 当前版本
-
-| 模块 | 当前版本 | 说明 |
-| --- | --- | --- |
-| ComponentLib | 1.6.0 | 当前 Component 发布版本 |
-| FinancialLib | 1.6.1 | 当前 Financial 发布版本 |
-| TerminalManagerLib | 1.4.0 | 当前 TerminalManager 发布版本 |
 
 ### 历史版本
 
@@ -104,6 +71,8 @@ implementation 'com.github.KOZENTech-Repo.KozenSDK:FinancialLib:1.6.1'
 - 1.5.0
 - 1.5.1
 - 1.6.0
+- 1.6.1
+- 1.6.2
 
 #### FinancialLib
 
@@ -129,6 +98,10 @@ implementation 'com.github.KOZENTech-Repo.KozenSDK:FinancialLib:1.6.1'
 - 1.5.2
 - 1.6.0
 - 1.6.1
+- 1.7.0
+- 1.7.1
+- 1.7.2
+- 1.8.0
 
 #### TerminalManagerLib
 
@@ -143,3 +116,8 @@ implementation 'com.github.KOZENTech-Repo.KozenSDK:FinancialLib:1.6.1'
 - 1.3.2
 - 1.3.3
 - 1.4.0
+- 1.4.1
+- 1.5.1
+- 1.5.2
+- 1.6.0
+- 1.7.0
